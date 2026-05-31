@@ -1,0 +1,16 @@
+.carObject{
+    border: 2px solid #f1f1f1;
+    border-radius: 15px;
+    width: 90%;
+    margin: auto auto;
+    padding: 2%;
+}
+.carObject h1{
+    font-size: 51px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.carObject p{
+    font-size:26px;
+    margin: 10px 0;
+}
