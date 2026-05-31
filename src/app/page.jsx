@@ -28,6 +28,23 @@ export default function Home() {
         </div>
         
       </section>
+      {/* flex box leson */}
+      <section className={styles.flexboxLession}>
+        <div className={styles.flexItem1}>
+
+        </div>
+        <div className={styles.flexItem2}>
+
+        </div>
+      </section>
+      <section className={styles.flexboxLession2}>
+        <div className={styles.flexItem1}>
+
+        </div>
+        <div className={styles.flexItem2}>
+
+        </div>
+      </section>
     </div>
   );
 }

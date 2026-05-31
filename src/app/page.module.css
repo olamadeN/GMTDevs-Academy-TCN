@@ -79,3 +79,31 @@
   color: #3A4357;
   height: fit-content;
 }
+.flexboxLession{
+  width: 100%;
+  height:500px;
+  background:#524949;
+  display: flex;
+  flex-direction: row;
+  align-items: center; /* vertical alignment */
+  justify-content: space-evenly;  /* horizontal alignment */
+}
+.flexboxLession2{
+  width: 100%;
+  height:500px;
+  background:#524949;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center; /* vertical alignment */
+  justify-content: space-evenly;  /* horizontal alignment */
+}
+.flexItem1{
+  width:40%;
+  height: 200px;
+  background: red;
+}
+.flexItem2{
+  width:40%;
+  height: 200px;
+  background: blue;
+}
