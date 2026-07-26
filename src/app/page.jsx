@@ -22,29 +22,17 @@ export default function Home() {
       <section className={styles.otherProg}>
         <div className={styles.otherProgDiv}>
           <h2>Cultivating Mental, Physical and Spiritual Growth</h2>
-          <div className="navBtn">
-            Other Programs
+          <div className={styles.otherProgCont}>
+            <div className={styles.otherProgCard}></div>
+            
+
+            <div className="navBtn">
+              Other Programs
+            </div>
           </div>
         </div>
-        
       </section>
-      {/* flex box leson */}
-      <section className={styles.flexboxLession}>
-        <div className={styles.flexItem1}>
-
-        </div>
-        <div className={styles.flexItem2}>
-
-        </div>
-      </section>
-      <section className={styles.flexboxLession2}>
-        <div className={styles.flexItem1}>
-
-        </div>
-        <div className={styles.flexItem2}>
-
-        </div>
-      </section>
+      
     </div>
   );
 }
