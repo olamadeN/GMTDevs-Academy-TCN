@@ -30,6 +30,7 @@
   position: absolute;
   top: 0%;
   left: 0%;
+  z-index: 0;
 }
 .headerNav{
   width: 100%;
@@ -80,8 +81,33 @@
   height: fit-content;
 }
 .otherProgCont{
-  width: 100%;
-  height:100px;
+  width: 120%;
+  height:auto;
   margin: 0 auto;
   border: 1px solid #000;
+  display: grid;
+  gap: 3%;
+  grid-template-columns: 1fr 1fr 1fr;
+
+}
+.otherProgCard{
+  width:100%;
+  height:283px;
+  overflow: hidden;
+  position:relative;
+}
+.otherProgCard img{
+  width:100%;
+  height:100%;
+  object-fit: cover;
+}
+.otherProgCard p{
+  position:absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  color: #f1f1f1;
+  font-size:  32px;
+  font-weight: 600;
 }

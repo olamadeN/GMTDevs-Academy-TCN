@@ -23,13 +23,27 @@ export default function Home() {
         <div className={styles.otherProgDiv}>
           <h2>Cultivating Mental, Physical and Spiritual Growth</h2>
           <div className={styles.otherProgCont}>
-            <div className={styles.otherProgCard}></div>
+                      
+            <div className={styles.otherProgCard}>
+              <div className={styles.overlay}></div>
+              <img src="/img/fellowship.jpg" alt="banner" />
+              <p>Fellowship</p>
+            </div>  
+            <div className={styles.otherProgCard}>
+              <div className={styles.overlay}></div>
+              <img src="/img/w2.jpg" alt="banner" />
+              <p>W2Media</p>
+            </div>  
+            <div className={styles.otherProgCard}>
+              <div className={styles.overlay}></div>
+              <img src="/img/snapshots.jpg" alt="banner" />
+              <p>Snapshots</p>
+            </div>  
             
-
-            <div className="navBtn">
+          </div>
+          <div className="navBtn">
               Other Programs
             </div>
-          </div>
         </div>
       </section>
       
