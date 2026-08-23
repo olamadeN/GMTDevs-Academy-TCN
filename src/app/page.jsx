@@ -22,24 +22,22 @@ export default function Home() {
       <section className={styles.otherProg}>
         <div className={styles.otherProgDiv}>
           <h2>Cultivating Mental, Physical and Spiritual Growth</h2>
-          <div className={styles.otherProgCont}>
-                      
+          <div className={styles.otherProgCont}>                      
             <div className={styles.otherProgCard}>
-              <div className={styles.overlay}></div>
+              <div className={styles.cardOverlay}></div>
               <img src="/img/fellowship.jpg" alt="banner" />
               <p>Fellowship</p>
             </div>  
             <div className={styles.otherProgCard}>
-              <div className={styles.overlay}></div>
+              <div className={styles.cardOverlay}></div>
               <img src="/img/w2.jpg" alt="banner" />
               <p>W2Media</p>
             </div>  
             <div className={styles.otherProgCard}>
-              <div className={styles.overlay}></div>
+              <div className={styles.cardOverlay}></div>
               <img src="/img/snapshots.jpg" alt="banner" />
               <p>Snapshots</p>
             </div>  
-            
           </div>
           <div className="navBtn">
               Other Programs

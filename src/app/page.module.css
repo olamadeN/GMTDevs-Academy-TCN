@@ -26,12 +26,13 @@
 .overlay{
   width: 100%;
   height:100%;
-  background: #00000063;
+  background: #00000062;
   position: absolute;
   top: 0%;
   left: 0%;
   z-index: 0;
 }
+
 .headerNav{
   width: 100%;
   position: absolute;
@@ -72,16 +73,17 @@
   display: flex;
   flex-direction: column;
   justify-content: space-around;
-  height: 350px ;
+  height: 700px ;
   align-items: center;
 }
 .otherProg h2{
+  width: 70%;
   font-size: 45px;
   color: #3A4357;
   height: fit-content;
 }
 .otherProgCont{
-  width: 120%;
+  width: 100%;
   height:auto;
   margin: 0 auto;
   border: 1px solid #000;
@@ -92,9 +94,21 @@
 }
 .otherProgCard{
   width:100%;
-  height:283px;
+  height:320px;
   overflow: hidden;
   position:relative;
+}
+.cardOverlay{
+  width: 100%;
+  height:100%;
+  background: #00000031;
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  z-index: 0;
+}
+.cardOverlay:hover{
+  background: #00000062;
 }
 .otherProgCard img{
   width:100%;
@@ -103,11 +117,11 @@
 }
 .otherProgCard p{
   position:absolute;
-  top: 50%;
+  bottom: 10%;
   left: 50%;
-  transform: translate(-50%, -50%);
+  transform: translate(-50%);
   z-index: 0;
   color: #f1f1f1;
-  font-size:  32px;
-  font-weight: 600;
+  font-size:  28px;
+  font-weight: 700;
 }
